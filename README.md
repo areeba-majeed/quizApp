@@ -46,12 +46,6 @@ The API fetch flow is implemented in `src/Components/QuizUI.jsx`.
 5. The UI renders the question text and answer buttons.
 6. When a user selects an answer, the selection is stored and used to calculate the score.
 
-### Example request
-
-```js
-fetch('https://old.quizapi.io/api/v1/questions?apiKey=i8UVFYgFeefDTeq8L1M83CisKcxhNCG6Ede15ABD&limit=10')
-```
-
 ### Error handling
 
 - If the API request fails, the user sees an error message.
